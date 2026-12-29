@@ -1,59 +1,85 @@
-# RankWeb
+![RankWeb.pl: software, SEO and Google Ads for online stores](banner.png)
 
-Od 25 lat rozwijam swoje doświadczenie zawodowe. Zajmuję się marketingiem internetowym, optymalizacją sklepów oraz tworzeniem dedykowanego oprogramowania. Łączę wiedzę techniczną z analityką i marketingiem w obszarze e-commerce.
+[Wersja polska](#rankweb--wersja-polska)
 
-## Zakres usług
+I help online stores solve technical problems, improve performance, automate repetitive tasks and manage product data. I develop applications, plugins and integrations, combining 25 years of experience with hands-on work in e-commerce and digital marketing.
 
-- Pozycjonowanie stron i sklepów internetowych (SEO).
-- Prowadzenie kampanii Google Ads i Meta Ads.
-- Optymalizacja wydajności i szybkości sklepów.
-- Analityka internetowa z wykorzystaniem GA4 i GTM.
-- Obsługa i optymalizacja sprzedaży na Allegro.
-- Rozwiązania dla sklepów PrestaShop i WooCommerce.
+## My projects
 
-## Oprogramowanie
+### [RankWeb SEO for Shoper](https://rankweb.pl/shoper-seo)
+An application available in the Shoper App Store. It builds an internal linking graph, identifies orphan pages, suggests links that store owners can approve or revert, performs SEO audits and generates product feeds. Built with PHP, Laravel and Filament.
 
-Tworzę dedykowane wtyczki i oprogramowanie dostosowane do potrzeb e-commerce. Rozwijam również aplikację SEO dla platformy Shoper oraz narzędzie Lead Hunter.
+### [Lead Hunter](https://chromewebstore.google.com/detail/lead-hunter/gabcelehgpfjkkahihjmicjjlibaihgp)
+A Chrome extension based on Manifest V3, available in the Chrome Web Store since October 2026. It monitors selected Facebook groups for keywords and saves matching posts as lead cards.
 
-## Jak pracuję
+### [COVA](https://github.com/cova-labs/cova)
+A private project memory prototype for people working with AI assistants. Currently undergoing internal testing.
 
-Każdą współpracę rozpoczynam od ręcznego audytu. Na jego podstawie przygotowuję wycenę. Klienci współpracują bezpośrednio ze mną jako właścicielem RankWeb.
+## What I do for online stores
 
-Na mojej stronie udostępniam przykładowe raporty, które pozwalają zapoznać się z formą prezentacji analiz. Są to materiały demonstracyjne, a nie raporty rzeczywistych klientów.
+- Custom plugins, modules and applications.
+- System integrations and process automation.
+- Product feeds for Google Merchant Center, Ceneo and Meta.
+- Performance optimization and Core Web Vitals.
+- Technical SEO, audits and troubleshooting.
+- Google Ads, GA4 and Google Tag Manager.
 
-## Kontakt
+## Technologies
 
-- Strona: https://rankweb.pl
-- E-mail: kontakt@rankweb.pl
-- Lokalizacja: Polska
+| Area | Technologies |
+|---|---|
+| Languages | PHP, TypeScript, JavaScript, Python, SQL, Bash, PowerShell, HTML, CSS |
+| Frameworks and tools | Laravel, Filament, NestJS, Next.js, React, Tailwind CSS, Prisma |
+| E-commerce | PrestaShop, WooCommerce, WordPress, Shoper, Allegro, BaseLinker |
+| Data and integrations | MySQL/MariaDB, PostgreSQL, REST API, OAuth, webhooks, XML, CSV |
+| Infrastructure | Linux servers, Docker, deployment automation |
+
+## Working with me
+
+You work directly with me. I start with a manual audit to understand your store, identify technical problems and determine what needs to be done.
+
+**Website:** [rankweb.pl](https://rankweb.pl)  
+**Email:** [kontakt@rankweb.pl](mailto:kontakt@rankweb.pl)
 
 ---
 
-# RankWeb (English)
+# RankWeb | Wersja polska
 
-I have 25 years of professional experience. I specialize in digital marketing, online store optimization and custom software development. My work combines technical expertise, analytics and marketing in the e-commerce sector.
+Pomagam sklepom internetowym rozwiązywać problemy techniczne, poprawiać wydajność, automatyzować powtarzalne zadania i zarządzać danymi produktowymi. Tworzę aplikacje, wtyczki oraz integracje, łącząc 25 lat doświadczenia z praktyczną pracą w e-commerce i marketingu internetowym.
 
-## Services
+## Moje projekty
 
-- Search engine optimization (SEO) for websites and online stores.
-- Google Ads and Meta Ads campaign management.
-- E-commerce performance and speed optimization.
-- Web analytics using GA4 and GTM.
-- Allegro sales management and optimization.
-- Solutions for PrestaShop and WooCommerce stores.
+### [RankWeb SEO dla Shopera](https://rankweb.pl/shoper-seo)
+Aplikacja dostępna w Shoper App Store. Buduje graf linkowania wewnętrznego, wykrywa strony bez linków wewnętrznych, proponuje linki, które właściciel sklepu może zatwierdzić lub cofnąć, wykonuje audyty SEO i generuje feedy produktowe. Wykorzystuje PHP, Laravel i Filament.
 
-## Software development
+### [Lead Hunter](https://chromewebstore.google.com/detail/lead-hunter/gabcelehgpfjkkahihjmicjjlibaihgp)
+Rozszerzenie Chrome oparte na Manifest V3, dostępne w Chrome Web Store od października 2026 roku. Monitoruje wybrane grupy na Facebooku pod kątem słów kluczowych i zapisuje pasujące wpisy jako karty leadów.
 
-I develop custom plugins and software tailored to e-commerce needs. I also develop an SEO application for the Shoper platform and a tool called Lead Hunter.
+### [COVA](https://github.com/cova-labs/cova)
+Prototyp prywatnej pamięci projektu dla osób pracujących z asystentami AI. Obecnie przechodzi testy wewnętrzne.
 
-## How I work
+## Czym zajmuję się dla sklepów internetowych
 
-I begin every engagement with a manual audit and prepare a quote based on its findings. Clients work directly with me as the owner of RankWeb.
+- Tworzenie dedykowanych wtyczek, modułów i aplikacji.
+- Integracje systemów i automatyzacja procesów.
+- Feedy produktowe dla Google Merchant Center, Ceneo i Meta.
+- Optymalizacja szybkości i Core Web Vitals.
+- Techniczne SEO, audyty i usuwanie błędów.
+- Google Ads, GA4 i Google Tag Manager.
 
-My website features sample reports illustrating how I present my analyses. These are demonstration materials, not reports from actual clients.
+## Technologie
 
-## Contact
+| Obszar | Technologie |
+|---|---|
+| Języki | PHP, TypeScript, JavaScript, Python, SQL, Bash, PowerShell, HTML, CSS |
+| Frameworki i narzędzia | Laravel, Filament, NestJS, Next.js, React, Tailwind CSS, Prisma |
+| E-commerce | PrestaShop, WooCommerce, WordPress, Shoper, Allegro, BaseLinker |
+| Dane i integracje | MySQL/MariaDB, PostgreSQL, REST API, OAuth, webhooki, XML, CSV |
+| Infrastruktura | Serwery Linux, Docker, automatyzacja wdrożeń |
 
-- Website: https://rankweb.pl
-- Email: kontakt@rankweb.pl
-- Location: Poland
+## Jak zacząć współpracę?
+
+Współpracujesz bezpośrednio ze mną. Zaczynam od ręcznego audytu, aby poznać Twój sklep, zidentyfikować problemy techniczne i ustalić zakres potrzebnych prac.
+
+**Strona internetowa:** [rankweb.pl](https://rankweb.pl)  
+**E-mail:** [kontakt@rankweb.pl](mailto:kontakt@rankweb.pl)
